@@ -1,4 +1,4 @@
-import { access, cp, mkdir, rm } from 'node:fs/promises'; 
+import { access, cp, mkdir, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const root = import.meta.dirname;

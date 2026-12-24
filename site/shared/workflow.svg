@@ -18,7 +18,7 @@
     <text x="81" y="35" fill="#e0daf4">order-intake.bpmn</text>
     <text x="508" y="35" text-anchor="end" fill="#c4b5ff">MODEL DIFF</text>
     <rect x="21" y="76" width="498" height="108" rx="12" fill="url(#grid)" stroke="#3b3856"/>
-    <rect X="21" y="204" width="498" height="112" rx="12" fill="url(#grid)" stroke="#50685f"/>
+    <rect x="21" y="204" width="498" height="112" rx="12" fill="url(#grid)" stroke="#50685f"/>
     <rect x="34" y="87" width="103" height="26" rx="6" fill="#292642"/>
     <rect x="34" y="215" width="103" height="26" rx="6" fill="#223932"/>
     <text x="85" y="105" text-anchor="middle" fill="#ded6f7">ORIGINAL</text>
