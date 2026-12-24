@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale-1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none';
+form-action 'none'">
+  <meta name="description" content="Compare local BPMN or DMN files directly in your browser.">
+  <link rel="canonical" href="https://delta.fluxbench.dev/compare/">
+  <link rel="icon" href="../assets/flowdelta.svg" type="image/svg+xm1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bpmn-js@18.33.1/dist/assets/diagram-js.css" integrity="sha256-c/mQ3NbNLtaWqmOjxzgiqX8OppoiHXbr5s8ksBER3yE=" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bpmn-js@18.33.1/dist/assets/bpmn-js.css" integrity="sha256-oa3V3KR5x3mlSt2lB/JnlvTWGlrhX2zBShsBf/ZbQBU=" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="core/css/diff-app.css">
+  <title>Compare files - FlowDelta</title>
+</head>
+
+<body>
+  <div id="app"></div>
+  <noscript>Enable JavaScript to compare your files in this browser.</noscript>
+  <footer>
+    <p><a href="../">Back to FlowDelta</a></p>
+    <nav aria-label="Policies">
+      <a href="https://fluxbench.dev/privacy/">Privacy</a> • 
+      <a href="https://fluxbench.dev/security/">Security</a> • 
+      <a href="https://fluxbench.dev/terms/">Terms</a>
+    </nav>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bpmn-js@18.33.1/dist/bpmn-navigated-viewer.production.min.js" integrity="sha256-kGY4ckkShYo8yjO6gcYkPeznTXvhNtrVaF5iatphjXU=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="core/js/util.js"></script>
+  <script src="core/js/model-parser.js"></script>
+  <script src="core/js/semantic-diff.js"></script>
+  <script src="core/js/text-diff.js"></script>
+  <script src="core/js/diagram-view.js"></script>
+  <script src="core/js/file-meta.js"></script>
+  <script src="core/js/diff-app.js"></script>
+  <script src="compare.js"></script>
+</body>
+
+</html>

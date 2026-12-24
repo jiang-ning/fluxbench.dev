@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 396">
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#575375" opacity=".58"/>
+    </pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#aaa4c6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="538" height="394" rx="20" fill="#17182b" stroke="#4a456a" stroke-width="2"/>
+  <path d="M2 57h536M2 336h536" stroke="#3b3856"/>
+  <g fill="#8078a5">
+    <circle cx="27" cy="29" r="4"/>
+    <circle cx="42" cy="29" r="4"/>
+    <circle cx="57" cy="29" r="4"/>
+  </g>
+  <g font-family="monospace" font-size="15" font-weight="700">
+    <text x="81" y="35" fill="#e0daf4">order-intake.bpmn</text>
+    <text x="508" y="35" text-anchor="end" fill="#c4b5ff">MODEL DIFF</text>
+    <rect x="21" y="76" width="498" height="108" rx="12" fill="url(#grid)" stroke="#3b3856"/>
+    <rect X="21" y="204" width="498" height="112" rx="12" fill="url(#grid)" stroke="#50685f"/>
+    <rect x="34" y="87" width="103" height="26" rx="6" fill="#292642"/>
+    <rect x="34" y="215" width="103" height="26" rx="6" fill="#223932"/>
+    <text x="85" y="105" text-anchor="middle" fill="#ded6f7">ORIGINAL</text>
+    <text x="85" y="233" text-anchor="middle" fill="#78ebcf">MODIFIED</text>
+    <g fill="#1e2039" stroke="#aaa4c6" stroke-width="2">
+      <circle cx="80" cy="146" r="13"/>
+      <circle cx="80" cy="276" r="13"/>
+      <rect x="149" y="124" width="105" height="44" rx="7"/>
+      <rect x="149" y="254" width="105" height="44" rx="7"/>
+      <circle cx="459" cy="146" r="14"/>
+      <circle cx="459" cy="276" r="14"/>
+    </g>
+    <rect x="307" y="254" width="95" height="44" rx="7" fill="#223932" stroke="#78ebcf" stroke-width="2"/>
+    <path d="M96 146h48m114 0h182M96 276h48m114 0h44m104 0h34" fill="none" stroke="#aaa4c6" stroke-width="2" marker-end="url(#arrow)"/>
+    <g fill="#f5f4ff" text-anchor="middle">
+      <text x="202" y="151">Intake</text>
+      <text x="202" y="281">Intake</text>
+    </g>
+    <text x="354" y="281" text-anchor="middle" fill="#78ebcf">Review</text>
+    <rect x="24" y="351" width="128" height="29" rx="7" fill="#223932"/>
+    <text x="88" y="371" text-anchor="middle" fill="#78ebcf">+ 1 added</text>
+    <text x="512" y="371" text-anchor="end" fill="#b7b9d1">2 unchanged</text>
+  </g>
+</svg>
