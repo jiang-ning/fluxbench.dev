@@ -2,6 +2,12 @@
 <html lang="en">
 
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NKBKP3MB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
@@ -24,11 +30,20 @@
     <h1>Security</h1>
     <p class="lede">How FlowDelta handles files and how to report a concern privately.</p>
     <h2>Where comparisons run</h2>
-    <p>The online and desktop editions read the files you select on your device. The online comparator's content security policy blocks outbound browser connections initiated by its scripts. The desktop app runs its comparison interface in a sandboxed renderer with Node.js integration disabled.</p>
-    <p>The browser extension is different: it contacts GitHub to retrieve file versions and metadata for  repositories you can already access. It can use your existing GitHub session; FlowDelta does not ask you to enter a GitHub password or access token.</p>
+    <p>The online and desktop editions read the files you select on your device. The online comparator's content
+      security policy blocks outbound browser connections initiated by its scripts. The desktop app runs its comparison
+      interface in a sandboxed renderer with Node.js integration disabled.</p>
+    <p>The browser extension is different: it contacts GitHub to retrieve file versions and metadata for repositories
+      you can already access. It can use your existing GitHub session; FlowDelta does not ask you to enter a GitHub
+      password or access token.</p>
     <h2>Report a security concern</h2>
-    <p>Open the <a href="https://github.com/jiang-ning/flowdelta/security">FlowDelta repository's Security tab</a>. If GitHub offers a <strong>Report a vulnerability</strong> button, use it to contact the maintainer  privately. If private reporting is unavailable, you may open a public issue asking for a private contact  method without sharing details of the concern.</p>
-    <p>In a private report, include the affected product, edition and version, a brief description, and the impact you observed. Use sanitized examples. Do not send credentials, private repository links, or confidential models. Do not post security details in a public issue.</p>
+    <p>Open the <a href="https://github.com/jiang-ning/flowdelta/security">FlowDelta repository's Security tab</a>. If
+      GitHub offers a <strong>Report a vulnerability</strong> button, use it to contact the maintainer privately. If
+      private reporting is unavailable, you may open a public issue asking for a private contact method without sharing
+      details of the concern.</p>
+    <p>In a private report, include the affected product, edition and version, a brief description, and the impact you
+      observed. Use sanitized examples. Do not send credentials, private repository links, or confidential models. Do
+      not post security details in a public issue.</p>
   </main>
   <footer class="wrap site-footer">
     <strong>FluxBench</strong>

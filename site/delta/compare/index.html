@@ -2,6 +2,12 @@
 <html lang="en">
 
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NKBKP3MB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none';
@@ -24,6 +30,7 @@ form-action 'none'">
       font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       text-align: center;
     }
+
     .loading-spinner {
       width: 36px;
       height: 36px;
@@ -32,19 +39,39 @@ form-action 'none'">
       border-radius: 50%;
       animation: loading-spin 0.8s linear infinite;
     }
-    .loading-screen p { margin: 0; }
-    .loading-screen button { padding: 8px 14px; cursor: pointer; }
-    .loading-screen [hidden] { display: none; }
+
+    .loading-screen p {
+      margin: 0;
+    }
+
+    .loading-screen button {
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+
+    .loading-screen [hidden] {
+      display: none;
+    }
+
     @keyframes loading-spin {
       to {
         transform: rotate(360deg);
       }
     }
+
     @media (prefers-reduced-motion: reduce) {
-      .loading-spinner { animation: none; }
+      .loading-spinner {
+        animation: none;
+      }
     }
   </style>
-  <noscript><style>.loading-screen {display: none;}</style></noscript>
+  <noscript>
+    <style>
+      .loading-screen {
+        display: none;
+      }
+    </style>
+  </noscript>
   <title>Compare files - FlowDelta</title>
 </head>
 
@@ -66,7 +93,9 @@ form-action 'none'">
     </nav>
   </footer>
   <script src="loading.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/bpmn-js@18.33.1/dist/bpmn-navigated-viewer.production.min.js" integrity="sha256-kGY4ckkShYo8yjO6gcYkPeznTXvhNtrVaF5iatphjXU=" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/bpmn-js@18.33.1/dist/bpmn-navigated-viewer.production.min.js"
+    integrity="sha256-kGY4ckkShYo8yjO6gcYkPeznTXvhNtrVaF5iatphjXU=" crossorigin="anonymous"
+    referrerpolicy="no-referrer"></script>
   <script defer src="core/js/util.js"></script>
   <script defer src="core/js/model-parser.js"></script>
   <script defer src="core/js/semantic-diff.js"></script>
