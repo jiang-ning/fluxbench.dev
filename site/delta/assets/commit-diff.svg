@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470">
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#575375" opacity=".58"/>
+    </pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#aaa4c6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="558" height="468" rx="20" fill="#17182b" stroke="#4a456a" stroke-width="2"/>
+  <path d="M2 56h556" stroke="#3b3856"/>
+  <g font-family="system-ui, sans-serif" font-size="18">
+    <text x="20" y="35" fill="#f5f4ff" font-weight="700">order-intake.bpmn</text>
+    <text x="540" y="35" fill="#c4b5ff" text-anchor="end" font-weight="700">COMMIT DIFF</text>
+
+    <rect x="20" y="72" width="252" height="145" rx="12" fill="#1e2039" stroke="#4a456a"/>
+    <rect x="288" y="72" width="252" height="145" rx="12" fill="#1e2039" stroke="#50685f"/>
+    <text x="34" y="98" fill="#c4b5ff" font-weight="700">Base commit</text>
+    <text x="302" y="98" fill="#78ebcf" font-weight="700">PR commit</text>
+    <rect x="34" y="108" width="224" height="34" rx="7" fill="#292642" stroke="#4a456a"/>
+    <rect x="302" y="108" width="224" height="34" rx="7" fill="#292642" stroke="#4a456a"/>
+    <g font-family="monospace" fill="#f5f4ff">
+      <text x="46" y="131">a12c9e4</text>
+      <text x="314" y="131">f87d3b2</text>
+    </g>
+    <path d="m236 122 5 5 5-5m258 0 5 5 5-5" fill="none" stroke="#c4b5ff" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#b7b9d1" font-size="16">
+      <text x="34" y="164">Alex Chen</text>
+      <text x="34" y="184">Dec 10, 2026 • 09:20 UTC</text>
+      <text x="302" y="164">Sam Rivera</text>
+      <text x="302" y="184" >Dec 11, 2026 • 14:45 UTC</text>
+    </g>
+    <g fill="#f5f4ff" font-size="17">
+      <text x="34" y="205">Model order intake</text>
+      <text x="302" y="205">Add manual review step</text>
+    </g>
+
+    <rect x="20" y="231" width="520" height="96" rx="12" fill="url(#grid)" stroke="#3b3856"/>
+    <rect x="20" y="339" width="520" height="110" rx="12" fill="url(#grid)" stroke="#50685f"/>
+    <text x="34" y="256" fill="#c4b5ff" font-weight="700">Base workflow</text>
+    <text x="34" y="364" fill="#78ebcf" font-weight="700">PR workflow</text>
+    <g fill="#1e2039" stroke="#aaa4c6" stroke-width="2">
+      <circle cx="76" cy="292" r="12"/>
+      <rect x="138" y="272" width="119" height="40" rx="7"/>
+      <circle cx="484" cy="292" r="13"/>
+      <circle cx="76" cy="411" r="12"/>
+      <rect x="138" y="391" width="119" height="40" rx="7"/>
+      <circle cx="484" cy="411" r="13"/>
+    </g>
+    <rect x="310" y="391" width="112" height="40" rx="7" fill="#223932" stroke="#78ebcf" stroke-width="2"/>
+    <path d="M92 292h40m130 0h203M92 411h40m130 0h42m123 0h38" fill="none" stroke="#aaa4c6" stroke-width="2" marker-end="url(#arrow)"/>
+    <g fill="#f5f4ff" text-anchor="middle">
+      <text x="197" y="298">Intake</text>
+      <text x="197" y="417">Intake</text>
+    </g>
+    <text x="366" y="417" fill="#78ebcf" text-anchor="middle" font-weight="700">+ Review</text>
+  </g>
+</svg>

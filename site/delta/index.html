@@ -11,7 +11,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="Compare two BPMN or DMN files with FlowDelta, online, in your browser extension, or on Windows.">
+    content="Compare BPMN diagram side by side and review BPMN and DMN changes with FlowDelta, online, on GitHub, or offline on Windows.">
   <link rel="canonical" href="https://delta.fluxbench.dev/">
   <link rel="icon" href="assets/flowdelta.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -31,14 +31,41 @@
       <div>
         <p class="eyebrow"><span></span> FLOWDELTA • MODEL DIFF</p>
         <h1>See what changed<br><em>in your models.</em></h1>
-        <p class="lede">Compare two BPMN or DMN files. Review changes to model elements, inspect BPMN diagrams,
-          or see the underlying XML diff.</p>
+        <p class="lede">Compare BPMN diagrams side by side, with synchronized pan and zoom and highlights for added, removed, and changed elements. Click a diagram element to inspect its properties, or jump to it from the change list.</p>
+        <p class="lede">The diagram view is for BPMN. For either BPMN or DMN, use <strong>Changes</strong> to compare model properties or <strong>XML</strong> to review line-by-line differences.</p>
         <a class="button primary" href="compare/">Compare files online <span aria-hidden="true">→</span>
         </a>
       </div>
       <figure class="hero-graphic">
         <img src="assets/workflow.svg" width="540" height="396"
           alt="Example workflow diff: the modified process adds a Review step after intake.">
+      </figure>
+    </section>
+    <section class="wrap section feature" id="github-review" aria-labelledby="github-heading">
+      <div>
+        <p class="eyebrow"><span></span> GITHUB REVIEWS</p>
+        <h2 id="github-heading">Review model changes where your team reviews code</h2>
+        <p class="lede">On a GitHub pull request, standalone commit, or branch comparison page, click <strong>FlowDelta</strong> in the bottom-right corner and choose a changed BPMN or DMN file.</p>
+        <p class="lede">The viewer compares the PR version with its base. To compare an individual commit with the file's previous committed version, open that commit from the PR first. When file history is available, use the commit pickers to compare other revisions and see each commit's author, date and time, comments, and short hash.</p>
+        <p class="lede">The extension uses your existing GitHub session to read private repositories you already have access to.</p>
+        <a class="button secondary">Get the browser extension <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-graphic feature-example">
+        <img src="assets/commit-diff.svg" width="560" height="470" alt="Example commit comparison with a version picker, short hash, author, timestamp, and comments on each side. The newer BPMN revision adds a Review task after Intake.">
+        <figcaption>Illustrated example: compare two commits of the same BPMN file.</figcaption>
+      </figure>
+    </section>
+    <section class="wrap section feature" id="code-diff" aria-labelledby="code-diff-heading">
+      <div>
+        <p class="eyebrow"><span></span> SCRIPTS &amp; EXPRESSIONS</p>
+        <h2 id="code-diff-heading">See what changed inside a model element</h2>
+        <p class="lede">A diagram can look the same even when its logic changes. Compare embedded JavaScript and expressions in BPMN tasks, activities, events, and sequence flows, or review expressions in DMN decisions.</p>
+        <p class="lede">Open the <strong>Changes</strong> tab to see original and modified values for each changed element. Switch to <strong>XML</strong> to see the exact lines that changed.</p>
+        <a class="button secondary" href="compare/">Try the online comparator <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="hero-graphic feature-example">
+        <img src="assets/code-diff.svg" width="560" height="232" alt="JavaScript diff in the Check order script task: total greater than 100 becomes total greater than or equal to 100.">
+        <figcaption>In this example, orders totaling exactly 100 now trigger a review.</figcaption>
       </figure>
     </section>
     <section class="wrap section" id="get-flowdelta" aria-labelledby="get-heading">
@@ -51,18 +78,17 @@
             <path d="M3 9h18m-10 4-2 2 2 2m3-4 2 2-2 2" />
           </svg>
           <h3>Online</h3>
-          <p>Open the comparison tool and select two files. No install or file upload required.</p> <a
-            class="button secondary" href="compare/">Launch web app <span aria-hidden="true">→</span></a>
+          <p>Compare files locally in your browser, with no install or file upload. The BPMN diagram viewer loads from a CDN and needs an internet connection.</p>
+          <a class="button secondary" href="compare/">Launch web app <span aria-hidden="true">→</span></a>
         </article>
-        <article class="card install-card">
+        <article class="card install-card" id="browser-extension">
           <svg class="channel-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M13 4a2 2 0 0 1 4 0v2h3v5h-2a2 2 0 0 0 0 4h2v5H4v-5h2a2 2 0 0 0 0-4H4V6h9z" />
           </svg>
           <h3>Browser extension</h3>
-          <p>Compare revisions of BPMN and DMN files while browsing GitHub.</p>
+          <p>Compare BPMN and DMN revisions from GitHub pull requests, commits, and branch comparisons.</p>
           <div class="store-links">
-            <a class="button secondary" href="https://chromewebstore.google.com/search/FlowDelta" target="_blank"
-              rel="noopener noreferrer">Search Chrome Web Store <span aria-hidden="true">↗</span></a>
+            <button class="button secondary" type="button" disabled>Search Chrome Web Store</button>
             <a class="button secondary" href="https://microsoftedge.microsoft.com/addons/search/FlowDelta"
               target="_blank" rel="noopener noreferrer">Search Edge Add-ons <span aria-hidden="true">↗</span></a>
           </div>
@@ -73,12 +99,12 @@
             <path d="M12 17v4m-4 0h8" />
           </svg>
           <h3>Windows desktop</h3>
-          <p>Use a dedicated desktop app to compare local model files on Windows.</p>
+          <p>Compare local BPMN and DMN files offline. The Windows app includes the BPMN diagram viewer, so even diagram comparisons work without an internet connection.</p>
           <a class="button secondary" href="https://apps.microsoft.com/search?query=FlowDelta" target="_blank"
             rel="noopener noreferrer">Search Microsoft Store <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <p class="store-note">Store buttons open searches in a new tab; direct listings have not been linked yet. </p>
+      <p class="store-note">Available store links open searches in a new tab; direct listings have not been linked yet.</p>
     </section>
   </main>
   <footer class="wrap site-footer">

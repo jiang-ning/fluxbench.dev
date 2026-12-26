@@ -81,12 +81,24 @@ nav a:hover,
   color: var(--text);
 }
 
-.hero {
+.hero,
+.feature {
   display: grid;
-  grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.hero {
+  grid-template-columns: 1fr 1fr;
   padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.feature {
+  grid-template-columns: 2fr 3fr;
+}
+
+.feature-example {
+  width: min(100%, 560px);
 }
 
 .eyebrow {
@@ -179,7 +191,7 @@ h3 {
   font-size: .9rem;
 }
 
-.secondary:hover {
+.secondary:hover:not(:disabled):hover {
   background: #323555;
   border-color: var(--accent);
 }
@@ -291,7 +303,26 @@ h3 {
   gap: .5rem;
 }
 
-.store-note {
+.store-links .button:disabled {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .1rem;
+  font-family: inherit;
+  line-height: inherit;
+  text-align: left;
+  color: var(--muted);
+  background: var(--surface);
+  border-color: var(--line);
+  cursor: not-allowed;
+}
+
+.store-status {
+  font-size: .8rem;
+  font-weight: 400;
+}
+
+.store-note,
+.feature-example figcaption {
   margin: 1rem 0 0;
   color: var(--muted);
   font-size: .88rem;
@@ -334,11 +365,12 @@ h3 {
 }
 
 @media (max-width: 850px) {
-  .hero {
+  .hero,
+  .feature {
     grid-template-columns: 1fr;
   }
 
-  .hero-graphic {
+  .hero .hero-graphic {
     width: min(100%, 540px);
   }
 
